@@ -1,0 +1,44 @@
+{
+  "20261220": {
+    "dateKey": "20261220",
+    "author": {
+      "name": "麦卡特鲵"
+    },
+    "text": {
+      "comment1": "世界已不再神奇",
+      "comment2": "澳门,中国.它们已离你而去",
+      "short": "世界已不再神奇,它们已离你而去",
+      "watchTitle": "",
+      "watchBody": ""
+    },
+    "geo": {
+      "reverse": "澳门,中国"
+    },
+    "event": "澳门回归纪念日",
+    "colors": {
+      "background": "#FF1A33"
+    },
+    "watchIcons": {
+      "38": "{img}/watchIcons/nextday_default/nextday_38.png",
+      "42": "{img}/watchIcons/nextday_default/nextday_42.png"
+    },
+    "images": {
+      "small": "{img}/20261220/default@2x.jpg!jpg85",
+      "small2x": "{img}/20261220/default@2x.jpg!jpg85",
+      "small568h2x": "{img}/20261220/default-568h@2x.jpg!jpg85",
+      "big": "{img}/20261220/big@2x.jpg!jpg85",
+      "big2x": "{img}/20261220/big@2x.jpg!jpg85",
+      "big568h2x": "{img}/20261220/big-568h@2x.jpg!jpg85",
+      "big568h3x": "{img}/20261220/big-568h@3x.jpg!jpg85",
+      "iphone-x": "{img}/20261220/iPhone-x.jpg!jpg85"
+    },
+    "timezone": {
+      "tz": "Asia/Macau",
+      "offset": -480
+    },
+    "thumbnail": {
+      "url": "data:image/jpeg;base64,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"
+    },
+    "modifiedAt": "2026-12-14T03:33:24.868Z"
+  }
+}
