@@ -1,0 +1,40 @@
+{
+  "20261217": {
+    "dateKey": "20261217",
+    "text": {
+      "comment1": "我们不是必需的吗？",
+      "comment2": "Shikoku,日本.对于大地",
+      "short": "我们不是必需的吗？对于大地",
+      "watchTitle": "",
+      "watchBody": ""
+    },
+    "geo": {
+      "reverse": "Shikoku,日本"
+    },
+    "colors": {
+      "background": "#00FA92"
+    },
+    "watchIcons": {
+      "38": "{img}/watchIcons/nextday_default/nextday_38.png",
+      "42": "{img}/watchIcons/nextday_default/nextday_42.png"
+    },
+    "images": {
+      "small": "{img}/20261217/default@2x.jpg!jpg85",
+      "small2x": "{img}/20261217/default@2x.jpg!jpg85",
+      "small568h2x": "{img}/20261217/default-568h@2x.jpg!jpg85",
+      "big": "{img}/20261217/big@2x.jpg!jpg85",
+      "big2x": "{img}/20261217/big@2x.jpg!jpg85",
+      "big568h2x": "{img}/20261217/big-568h@2x.jpg!jpg85",
+      "big568h3x": "{img}/20261217/big-568h@3x.jpg!jpg85",
+      "iphone-x": "{img}/20261217/iPhone-x.jpg!jpg85"
+    },
+    "timezone": {
+      "tz": "Asia/Tokyo",
+      "offset": -540
+    },
+    "thumbnail": {
+      "url": "data:image/jpeg;base64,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"
+    },
+    "modifiedAt": "2026-12-14T03:33:24.103Z"
+  }
+}
